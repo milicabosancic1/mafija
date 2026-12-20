@@ -4,7 +4,7 @@ Web verzija društvene igre **Mafija** za igranje uživo, sa telefona. Jedan tel
 
 Nema instalacije, naloga ni servera. Otvori link, napravi sobu i igraj.
 
-**▶ Igraj:** https://TVOJ-USERNAME.github.io/mafija/
+**▶ Igraj:** https://milicabosancic1.github.io/mafija/
 
 ---
 
